@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying article."
+title: "yb-socf: Spin-orbit crystal-field calculations of ytterbium(III) complexes"
+type: software
+authors:
+  - family-names: Li
+    given-names: Barry Y.
+version: 1.0.0
+license: MIT
+preferred-citation:
+  type: article
+  title: "Elucidating ultranarrow 2F7/2 to 2F5/2 absorption in ytterbium(III) complexes"
+  authors:
+    - family-names: Li
+      given-names: Barry Y.
+    - family-names: Dickerson
+      given-names: Claire E.
+    - family-names: Shin
+      given-names: Ashley J.
+    - family-names: Zhao
+      given-names: Changling
+    - family-names: Shen
+      given-names: Yi
+    - family-names: He
+      given-names: Yongjia
+    - family-names: Diaconescu
+      given-names: Paula L.
+    - family-names: Alexandrova
+      given-names: Anastassia N.
+    - family-names: Caram
+      given-names: Justin R.
+  journal: Chemical Science
+  year: 2024
+  volume: 15
+  issue: 31
+  start: 12451
+  end: 12458
+  doi: 10.1039/D4SC02944E
